@@ -1,6 +1,6 @@
 # smartdoor
 
-A new Flutter project.
+A new Flutter project about some prototype smardoor using esp32-s3 and camera ov5640 af
 
 ## Getting Started
 
